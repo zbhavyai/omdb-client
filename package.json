@@ -26,26 +26,26 @@
     "url": "https://www.buymeacoffee.com/zbhavyai"
   },
   "dependencies": {
-    "axios": "^1.20.0",
-    "bootstrap": "^5.3.8",
+    "axios": "^1.21.1",
+    "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
     "react-bootstrap": "^2.10.10",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.4"
+    "react-router-dom": "^7.18.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "eslint": "^10.13.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.7",
-    "globals": "^17.13.0",
-    "netlify-cli": "^27.14.2",
-    "prettier": "^3.9.10",
-    "vite": "^8.3.5"
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "netlify-cli": "^27.20.1",
+    "prettier": "^3.10.1",
+    "vite": "^8.3.8"
   }
 }
